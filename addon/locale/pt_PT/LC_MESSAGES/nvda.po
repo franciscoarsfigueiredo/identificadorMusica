@@ -1,0 +1,122 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: pt_PT\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "\r\nCorrespondência: "
+msgstr "\r\nCorrespondência: "
+
+msgid "\r\nIntérprete: "
+msgstr "\r\nIntérprete: "
+
+msgid "A captar áudio durante {duration} segundos."
+msgstr "A captar áudio durante {duration} segundos."
+
+msgid "A pesquisar áudio guardado."
+msgstr "A pesquisar áudio guardado."
+
+msgid "Abrir diagnóstico"
+msgstr "Abrir diagnóstico"
+
+msgid "AcoustID não configurado."
+msgstr "AcoustID não configurado."
+
+msgid "Ajuda"
+msgstr "Ajuda"
+
+msgid "Chave API de aplicação AcoustID:"
+msgstr "Chave API de aplicação AcoustID:"
+
+msgid "Configuração guardada."
+msgstr "Configuração guardada."
+
+msgid "Configuração..."
+msgstr "Configuração..."
+
+msgid "Copiar informação"
+msgstr "Copiar informação"
+
+msgid "Correspondências encontradas"
+msgstr "Correspondências encontradas"
+
+msgid "Correspondências encontradas:"
+msgstr "Correspondências encontradas:"
+
+msgid "Desconhecido"
+msgstr "Desconhecido"
+
+msgid "Duração da captação em segundos:"
+msgstr "Duração da captação em segundos:"
+
+msgid "Erro ao guardar a configuração: "
+msgstr "Erro ao guardar a configuração: "
+
+msgid "Erro na identificação: "
+msgstr "Erro na identificação: "
+
+msgid "Escolhe o serviço para pesquisar o áudio guardado."
+msgstr "Escolhe o serviço para pesquisar o áudio guardado."
+
+msgid "Fechar"
+msgstr "Fechar"
+
+msgid "Identifica a música que está a tocar no computador"
+msgstr "Identifica a música que está a tocar no computador"
+
+msgid "Identificador de Músicas"
+msgstr "Identificador de Músicas"
+
+msgid "Identificador de música"
+msgstr "Identificador de música"
+
+msgid "Identificação cancelada."
+msgstr "Identificação cancelada."
+
+msgid "Identificação em curso."
+msgstr "Identificação em curso."
+
+msgid "Informação copiada."
+msgstr "Informação copiada."
+
+msgid "Música identificada por "
+msgstr "Música identificada por "
+
+msgid "Música: "
+msgstr "Música: "
+
+msgid "Não existe áudio guardado."
+msgstr "Não existe áudio guardado."
+
+msgid "Não foi encontrada nenhuma música ("
+msgstr "Não foi encontrada nenhuma música ("
+
+msgid "Não foi encontrada nenhuma música. AcoustID não configurado."
+msgstr "Não foi encontrada nenhuma música. AcoustID não configurado."
+
+msgid "Não indicada pelo serviço"
+msgstr "Não indicada pelo serviço"
+
+msgid "O Chromaprint não conseguiu analisar o áudio: "
+msgstr "O Chromaprint não conseguiu analisar o áudio: "
+
+msgid "O áudio captado contém silêncio ou volume demasiado baixo."
+msgstr "O áudio captado contém silêncio ou volume demasiado baixo."
+
+msgid "Pesquisar automaticamente no outro serviço se não houver correspondências"
+msgstr "Pesquisar automaticamente no outro serviço se não houver correspondências"
+
+msgid "Procurar ficheiro..."
+msgstr "Procurar ficheiro..."
+
+msgid "Repetir pesquisa"
+msgstr "Repetir pesquisa"
+
+msgid "Repetir pesquisa..."
+msgstr "Repetir pesquisa..."
+
+msgid "Resultado da identificação"
+msgstr "Resultado da identificação"
+
+msgid "Serviço de identificação:"
+msgstr "Serviço de identificação:"
+
+msgid "pedido rejeitado"
+msgstr "pedido rejeitado"

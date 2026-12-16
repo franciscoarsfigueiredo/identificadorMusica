@@ -1,0 +1,198 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "\r\nCorrespondência: "
+msgstr ""
+
+msgid "\r\nIntérprete: "
+msgstr ""
+
+msgid "A captar áudio durante {duration} segundos."
+msgstr ""
+
+msgid "A pesquisar áudio guardado."
+msgstr ""
+
+msgid "Abrir diagnóstico"
+msgstr ""
+
+msgid "AcoustID não configurado."
+msgstr ""
+
+msgid "Ajuda"
+msgstr ""
+
+msgid "Chave API de aplicação AcoustID:"
+msgstr ""
+
+msgid "Configuração guardada."
+msgstr ""
+
+msgid "Configuração..."
+msgstr ""
+
+msgid "Copiar informação"
+msgstr ""
+
+msgid "Correspondências encontradas"
+msgstr ""
+
+msgid "Correspondências encontradas:"
+msgstr ""
+
+msgid "Desconhecido"
+msgstr ""
+
+msgid "Duração da captação em segundos:"
+msgstr ""
+
+msgid "Erro ao guardar a configuração: "
+msgstr ""
+
+msgid "Erro na identificação: "
+msgstr ""
+
+msgid "Escolhe o serviço para pesquisar o áudio guardado."
+msgstr ""
+
+msgid "Fechar"
+msgstr ""
+
+msgid "Identifica a música que está a tocar no computador"
+msgstr ""
+
+msgid "Identificador de Músicas"
+msgstr ""
+
+msgid "Identificador de música"
+msgstr ""
+
+msgid "Identificação cancelada."
+msgstr ""
+
+msgid "Identificação em curso."
+msgstr ""
+
+msgid "Informação copiada."
+msgstr ""
+
+msgid "Música identificada por "
+msgstr ""
+
+msgid "Música: "
+msgstr ""
+
+msgid "Não existe áudio guardado."
+msgstr ""
+
+msgid "Não foi encontrada nenhuma música ("
+msgstr ""
+
+msgid "Não foi encontrada nenhuma música. AcoustID não configurado."
+msgstr ""
+
+msgid "Não indicada pelo serviço"
+msgstr ""
+
+msgid "O Chromaprint não conseguiu analisar o áudio: "
+msgstr ""
+
+msgid "O áudio captado contém silêncio ou volume demasiado baixo."
+msgstr ""
+
+msgid "Pesquisar automaticamente no outro serviço se não houver correspondências"
+msgstr ""
+
+msgid "Procurar ficheiro..."
+msgstr ""
+
+msgid "Repetir pesquisa"
+msgstr ""
+
+msgid "Repetir pesquisa..."
+msgstr ""
+
+msgid "Resultado da identificação"
+msgstr ""
+
+msgid "Serviço de identificação:"
+msgstr ""
+
+msgid "pedido rejeitado"
+msgstr ""
+
+
+msgid "Identifica música através do áudio do sistema ou do microfone"
+msgstr ""
+
+msgid "Identificar ficheiro selecionado no Explorador"
+msgstr ""
+
+msgid "Selecionar ficheiro musical"
+msgstr ""
+
+msgid "Serviço para identificar o ficheiro"
+msgstr ""
+
+msgid "Identificar ficheiro"
+msgstr ""
+
+msgid "Configura a chave API e o fpcalc.exe."
+msgstr ""
+
+msgid "Não foi encontrada nenhuma música."
+msgstr ""
+
+msgid "Metadados do Windows"
+msgstr ""
+
+msgid "Identificar ficheiro..."
+msgstr ""
+
+msgid "Fonte de áudio"
+msgstr ""
+
+msgid "Dispositivo de entrada"
+msgstr ""
+
+msgid "Serviço de identificação"
+msgstr ""
+
+msgid "Microfone predefinido do Windows"
+msgstr ""
+
+msgid "Chave de utilizador AcoustID"
+msgstr ""
+
+msgid "Token AudD"
+msgstr ""
+
+msgid "Servidor ACRCloud"
+msgstr ""
+
+msgid "Chave ACRCloud"
+msgstr ""
+
+msgid "Segredo ACRCloud"
+msgstr ""
+
+msgid "Fonte de áudio:"
+msgstr ""
+
+msgid "Áudio do sistema"
+msgstr ""
+
+msgid "Microfone"
+msgstr ""
+
+msgid "Dispositivo de entrada:"
+msgstr ""
+
+msgid "Não foi possível enumerar os microfones."
+msgstr ""
+
+msgid "Microfone anteriormente selecionado (indisponível)"
+msgstr ""
+
+msgid "Permitir pesquisa automática paga: "
+msgstr ""

@@ -1,0 +1,3 @@
+Identificador de Musicas / Music Identifier
+SPDX-License-Identifier: GPL-2.0-or-later
+The original add-on code is licensed under GNU GPL version 2 or (at your option) any later version. See COPYING.txt. Third-party components retain their own licenses.

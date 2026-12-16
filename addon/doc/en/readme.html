@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Music Identifier</title><link rel="stylesheet" href="../style.css"></head><body>
+<h1 id="music-identifier">Music Identifier</h1>
+<h2 id="information">Information</h2>
+<p>Version: 2.0.</p>
+<p>Compatibility: NVDA 2023.1 and later. Declared last-tested API
+version: 2026.3.</p>
+<h2 id="introduction">Introduction</h2>
+<p>This add-on identifies music playing on your computer, music captured
+through a microphone, and music files. It can also retrieve Windows
+media metadata.</p>
+<h2 id="keyboard-commands">Keyboard commands</h2>
+<ul>
+<li>NVDA+Shift+M: identify music using the configured audio source.</li>
+<li>NVDA+Shift+Alt+M: identify the file selected in Windows
+Explorer.</li>
+</ul>
+<p>Commands can be changed in NVDA’s Input Gestures dialog under the
+Music Identifier category.</p>
+<h2 id="add-on-menu">Add-on menu</h2>
+<p>Press NVDA+N and open Tools, Music Identifier.</p>
+<ul>
+<li>Configuration: change preferences and API credentials.</li>
+<li>Identify file: choose a music file and recognition service.</li>
+<li>Windows metadata: retrieve information about the currently playing
+track.</li>
+<li>Retry search: search the last recording using a selected
+service.</li>
+<li>Open Chromaprint folder: open the folder where fpcalc.exe must be
+placed.</li>
+<li>Open diagnostics: open the diagnostic folder.</li>
+<li>Help: open this document.</li>
+</ul>
+<h2 id="configuration">Configuration</h2>
+<h3 id="audio-source">Audio source</h3>
+<p>Choose system audio to identify music playing on the computer, or
+microphone to identify ambient music. For microphone capture, select an
+input device or use the Windows default microphone.</p>
+<h3 id="duration-and-service">Duration and service</h3>
+<p>Choose Shazam, AudD or ACRCloud. Capture duration ranges from 10 to
+120 seconds, with an initial value of 15 seconds. AudD and ACRCloud
+receive the first 10 seconds.</p>
+<p>Automatic fallback can try another service. Paid automatic searches
+require individual permission for AudD and ACRCloud. Explicitly choosing
+a paid service may also incur charges.</p>
+<h2 id="recognition-services">Recognition services</h2>
+<h3 id="shazam">Shazam</h3>
+<p>Identifies system audio, microphone audio and music files. No API key
+is required in the add-on. It uses the unofficial ShazamIO
+interface.</p>
+<p>The external Python path field allows you to specify python.exe or py
+when needed.</p>
+<h3 id="acoustid">AcoustID</h3>
+<p>Designed for complete music files. Chromaprint (fpcalc.exe) generates
+a fingerprint of the first 120 seconds, and the full file duration is
+also submitted.</p>
+<p>Register an application to obtain an application API key.</p>
+<p><a href="https://acoustid.org/new-application">Register an AcoustID
+application</a></p>
+<p>From 1 January 2027 a user key is required. You can obtain a user key and enter it in the corresponding
+field.</p>
+<p><a href="https://acoustid.org/api-key">Get an AcoustID user
+key</a></p>
+<p>Enter the keys in the add-on configuration.</p>
+<h4 id="installing-chromaprint">Installing Chromaprint</h4>
+<p>fpcalc.exe is not bundled. Download the official Windows 64-bit ZIP
+(windows-x86_64), for example version 1.6.2.</p>
+<p><a href="https://github.com/acoustid/chromaprint/releases">Download
+Chromaprint</a></p>
+<p>Extract the ZIP. In the add-on menu, select Open Chromaprint folder
+and copy only fpcalc.exe into that folder.</p>
+<p>For a standard NVDA installation, the folder is:</p>
+<p><code>%APPDATA%\nvda\identificadorMusica</code></p>
+<p>For portable NVDA, the folder is inside the active NVDA configuration
+directory. The menu always opens the correct folder.</p>
+<p>No NVDA restart is required. The executable remains in the
+configuration folder across add-on updates. When upgrading from an
+earlier version, install the executable in this new location. Without
+it, only AcoustID recognition is unavailable.</p>
+<h3 id="audd">AudD</h3>
+<p>Identifies system or microphone audio. Create an account and obtain
+an API token from the dashboard.</p>
+<p><a href="https://dashboard.audd.io/">AudD dashboard</a></p>
+<p>Enter the token in the AudD token field. Check the service terms and
+costs in your account before use.</p>
+<h3 id="acrcloud">ACRCloud</h3>
+<p>Identifies system or microphone audio. Open the console and create a
+music recognition project using the ACRCloud Music database and Recorded
+Audio mode.</p>
+<p><a href="https://console.acrcloud.com/">ACRCloud console</a></p>
+<p>Enter the project’s Host, Access Key and Access Secret in the
+corresponding configuration fields. Check the service terms and costs in
+your account before use.</p>
+<h2 id="identify-music-during-playback">Identify music during
+playback</h2>
+<p>Configure the audio source and service. While music is playing, press
+NVDA+Shift+M and wait for the result. Avoid other sounds during
+capture.</p>
+<h2 id="identify-a-music-file">Identify a music file</h2>
+<p>Select a file in Windows Explorer and press NVDA+Shift+Alt+M. If the
+selection cannot be retrieved, a file picker opens.</p>
+<p>Alternatively, use Identify file in the add-on menu.</p>
+<p>Choose AcoustID or Shazam and wait for the result. The original file
+is not modified.</p>
+<h2 id="windows-metadata">Windows metadata</h2>
+<p>While music is playing, select Windows metadata in the add-on menu.
+This queries the current media session using PowerShell without
+recording audio. It depends on player support and Windows policies.</p>
+<h2 id="results">Results</h2>
+<p>The results dialog displays the title, artist and match score when
+available. Use Copy information to copy the results or Close to
+exit.</p>
+<h2 id="diagnostics-and-privacy">Diagnostics and privacy</h2>
+<p>Open diagnostics provides access to audio.wav, diagnostico.json and
+diagnostico-ficheiro.json when present.</p>
+<p>Settings are stored in identificadorMusica.json in the NVDA
+configuration directory. For a standard installation, the path is
+<code>%APPDATA%\nvda\identificadorMusica.json</code>.</p>
+<p>API keys are stored locally in plain text. Do not share this file.
+Audio is sent to the selected acoustic recognition services; AcoustID
+receives the fingerprint and file duration. The recording remains
+available locally for retrying searches.</p>
+<h2 id="licenses">Licenses</h2>
+<p>The original add-on code is licensed under GNU GPL version 2 or
+later. Third-party components retain their own licenses.</p>
+<p><a href="../../COPYING.txt">GPL license</a></p>
+<p><a href="../licenses/THIRD-PARTY-NOTICES.txt">Third-party
+notices</a></p>
+<p>The add-on includes third-party components. Recognition services have
+their own terms of use.</p>
+<p><a href="../licenses/index.html">Third-party licenses</a></p>
+<h2 id="changes">Changes</h2>
+<h3 id="version-2.0">Version 2.0</h3><p>Preparation of the first public edition; recognition behavior unchanged.</p><h3 id="version-1.7.6">Version 1.7.6</h3><p>External process shutdown, AcoustID header authentication and diagnostic redaction.</p><h3 id="version-1.7.5">Version 1.7.5</h3>
+<p>Chromaprint is installed separately in a fixed NVDA configuration
+folder. Added a menu command to open the folder and removed the
+executable path setting.</p>
+<h3 id="version-1.7.4">Version 1.7.4</h3>
+<p>Reorganized help and license notices. No functional changes.</p>
+<h3 id="version-1.7.3">Version 1.7.3</h3>
+<p>Improved focus handling in file selection, service selection and
+retry dialogs.</p>
+<h3 id="versions-1.7-to-1.7.2">Versions 1.7 to 1.7.2</h3>
+<p>Added AudD, ACRCloud, file recognition and Windows metadata. Improved
+AcoustID results and corrected the installation manifest.</p>
+</body></html>

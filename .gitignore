@@ -1,0 +1,7 @@
+.venv/
+build/
+dist/
+*.spec
+*.nvda-addon
+__pycache__/
+addon/globalPlugins/identificadorMusica/shazam-worker/

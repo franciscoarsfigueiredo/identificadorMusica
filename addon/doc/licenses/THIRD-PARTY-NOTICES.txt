@@ -1,0 +1,21 @@
+THIRD-PARTY NOTICES — 2.0
+
+Chromaprint and FFmpeg are not distributed with this add-on. Users obtain fpcalc separately from the official project. Retained Chromaprint license texts are informational.
+https://github.com/acoustid/chromaprint/releases
+
+ShazamIO 0.9.0 and ShazamIO Core 2.0.0: see original MIT licenses and Core third-party notices in this directory. The Shazam interface is unofficial; library licensing does not grant service authorization.
+https://github.com/shazamio/ShazamIO
+
+Python 3.12 runtime, PyInstaller 6.22.3 and other Python dependencies: see retained original license files. OpenSSL 3 uses Apache-2.0; the bundled binary identifies itself as OpenSSL 3.0.16. See OpenSSL-Apache-2.0.txt and https://github.com/openssl/openssl/tree/openssl-3.0.16. Exact upstream attribution completeness remains unverified. Python-LICENSE.txt includes the additional Microsoft Windows distribution conditions and libffi license. The origin of the standalone VCRUNTIME DLLs and compliance with Microsoft downstream terms remain unverified. These terms apply to Microsoft code, not the GPL-licensed add-on.
+https://www.openssl.org/source/license.html
+https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
+
+AcoustID, AudD and ACRCloud are external services with separate terms; individual API keys do not replace those terms.
+https://acoustid.org/
+https://audd.io/
+https://www.acrcloud.com/
+
+Status: release candidate; redistribution compliance audit and Shazam service permission remain pending. Do not treat this notice as clearance for public distribution.
+
+
+The bundled worker is a separate executable communicating via command-line arguments and JSON. No Apple endorsement or authorization is claimed. Audio or fingerprints may be transmitted to the selected external service.
