@@ -4,7 +4,7 @@ Francisco Figueiredo and Francisco José Piedade. GPL-2.0-or-later for original 
 
 Release candidate: public redistribution clearance is pending. See addon/doc/licenses/THIRD-PARTY-NOTICES.txt.
 
-This archive excludes the prebuilt Shazam worker and fpcalc. The add-on supports an external Python interpreter for Shazam. Install Python 3.12 and ShazamIO 0.9.0 in a dedicated environment, then set the interpreter path in the add-on. See addon/doc/pt_PT/readme.md or addon/doc/en/readme.md.
+This archive excludes the prebuilt Shazam worker and fpcalc. The add-on supports an external Python interpreter for Shazam. Install Python 3.12 and ShazamIO 0.9.0 in a dedicated environment, then set the interpreter path in the add-on. See addon/doc/pt/readme.md or addon/doc/en/readme.md.
 
 To package the source-only add-on, run `python build.py`. This does not rebuild the bundled worker. The original worker build environment and complete native dependency provenance have not been verified.
 

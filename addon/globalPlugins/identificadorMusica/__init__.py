@@ -28,7 +28,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
                 gui.mainFrame.sysTrayIcon.Bind(wx.EVT_MENU,handler,item)
             self.item=self.menu.AppendSubMenu(self.submenu,_('Identificador de música'))
     def openHelp(self,event):
-        os.startfile(os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..','doc','pt_PT','readme.html')))
+        os.startfile(os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..','doc','pt','readme.html')))
     def openChromaprint(self,event):
         try:
             os.makedirs(self.chromaprintDir,exist_ok=True)
