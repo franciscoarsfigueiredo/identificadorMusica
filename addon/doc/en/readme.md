@@ -139,6 +139,8 @@ The add-on includes third-party components. Recognition services have their own 
 
 ### Version 2.0
 
+English interface translation and help in the NVDA language; no changes to music recognition.
+
 Preparation of the first public edition; recognition behavior unchanged.
 
 ### Version 1.7.6

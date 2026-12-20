@@ -141,6 +141,8 @@ O extra inclui componentes de terceiros. Os serviços de reconhecimento têm con
 
 ### Versão 2.0
 
+Tradução da interface para inglês e ajuda no idioma do NVDA; sem alterações no reconhecimento musical.
+
 Preparação da primeira edição pública; sem alterações no reconhecimento musical.
 
 ### Versão 1.7.6

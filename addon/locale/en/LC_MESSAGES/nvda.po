@@ -1,0 +1,315 @@
+msgid ""
+msgstr "Project-Id-Version: identificadorMusica 2.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nLanguage: en\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: globalPlugins/identificadorMusica/__init__.py:280
+msgid "\r\nCorrespondência: "
+msgstr "\r\nMatch: "
+
+#: globalPlugins/identificadorMusica/__init__.py:280
+msgid "\r\nIntérprete: "
+msgstr "\r\nArtist: "
+
+#: globalPlugins/identificadorMusica/__init__.py:109
+msgid "A captar áudio durante {duration} segundos."
+msgstr "Capturing audio for {duration} seconds."
+
+#: globalPlugins/identificadorMusica/__init__.py:295
+msgid "A consultar {service}."
+msgstr "Querying {service}."
+
+#: globalPlugins/identificadorMusica/__init__.py:109
+msgid "A pesquisar áudio guardado."
+msgstr "Searching saved audio."
+
+#: globalPlugins/identificadorMusica/services17.py:51
+msgid "ACRCloud: configuração incompleta"
+msgstr "ACRCloud: incomplete configuration"
+
+#: globalPlugins/identificadorMusica/services17.py:53
+msgid "ACRCloud: servidor inválido"
+msgstr "ACRCloud: invalid host"
+
+#: globalPlugins/identificadorMusica/__init__.py:25
+msgid "Abrir diagnóstico"
+msgstr "Open diagnostics"
+
+#: globalPlugins/identificadorMusica/__init__.py:25
+msgid "Abrir pasta do Chromaprint"
+msgstr "Open Chromaprint folder"
+
+#: globalPlugins/identificadorMusica/__init__.py:138
+msgid "AcoustID não configurado."
+msgstr "AcoustID is not configured."
+
+#: globalPlugins/identificadorMusica/__init__.py:25
+msgid "Ajuda"
+msgstr "Help"
+
+#: globalPlugins/identificadorMusica/services17.py:46
+msgid "AudD: token não configurado"
+msgstr "AudD: token not configured"
+
+#: globalPlugins/identificadorMusica/__init__.py:70
+msgid "Caminho do Python externo para Shazam (python.exe ou py):"
+msgstr "External Python path for Shazam (python.exe or py):"
+
+#: globalPlugins/identificadorMusica/capture.py:65
+msgid "Cancelado"
+msgstr "Cancelled"
+
+#: globalPlugins/identificadorMusica/__init__.py:73
+msgid "Chave ACRCloud"
+msgstr "ACRCloud access key"
+
+#: globalPlugins/identificadorMusica/__init__.py:52
+msgid "Chave API de aplicação AcoustID:"
+msgstr "AcoustID application API key:"
+
+#: globalPlugins/identificadorMusica/__init__.py:73
+msgid "Chave de utilizador AcoustID"
+msgstr "AcoustID user key"
+
+#: globalPlugins/identificadorMusica/__init__.py:245
+msgid "Configura a chave API de aplicação AcoustID."
+msgstr "Configure the AcoustID application API key."
+
+#: globalPlugins/identificadorMusica/__init__.py:105
+msgid "Configura a chave API."
+msgstr "Configure the API key."
+
+#: globalPlugins/identificadorMusica/__init__.py:247 globalPlugins/identificadorMusica/__init__.py:201
+msgid "Configura a chave de utilizador AcoustID."
+msgstr "Configure the AcoustID user key."
+
+#: globalPlugins/identificadorMusica/__init__.py:83
+msgid "Configuração guardada."
+msgstr "Settings saved."
+
+#: globalPlugins/identificadorMusica/__init__.py:25
+msgid "Configuração..."
+msgstr "Configuration..."
+
+#: globalPlugins/identificadorMusica/__init__.py:282
+msgid "Copiar informação"
+msgstr "Copy information"
+
+#: globalPlugins/identificadorMusica/__init__.py:281
+msgid "Correspondências encontradas"
+msgstr "Matches found"
+
+#: globalPlugins/identificadorMusica/__init__.py:279
+msgid "Correspondências encontradas:"
+msgstr "Matches found:"
+
+#: globalPlugins/identificadorMusica/__init__.py:280
+msgid "Desconhecido"
+msgstr "Unknown"
+
+#: globalPlugins/identificadorMusica/__init__.py:62
+msgid "Dispositivo de entrada"
+msgstr "Input device"
+
+#: globalPlugins/identificadorMusica/__init__.py:56
+msgid "Dispositivo de entrada:"
+msgstr "Input device:"
+
+#: globalPlugins/identificadorMusica/__init__.py:67
+msgid "Duração da captação em segundos:"
+msgstr "Capture duration in seconds:"
+
+#: globalPlugins/identificadorMusica/__init__.py:85
+msgid "Erro ao guardar a configuração: "
+msgstr "Error saving settings: "
+
+#: globalPlugins/identificadorMusica/__init__.py:152 globalPlugins/identificadorMusica/__init__.py:145
+msgid "Erro na identificação: "
+msgstr "Recognition error: "
+
+#: globalPlugins/identificadorMusica/__init__.py:94
+msgid "Escolhe o serviço para pesquisar o áudio guardado."
+msgstr "Choose the service to search saved audio."
+
+#: globalPlugins/identificadorMusica/__init__.py:289
+msgid "Fechar"
+msgstr "Close"
+
+#: globalPlugins/identificadorMusica/__init__.py:55
+msgid "Fonte de áudio"
+msgstr "Audio source"
+
+#: globalPlugins/identificadorMusica/__init__.py:54
+msgid "Fonte de áudio:"
+msgstr "Audio source:"
+
+#: globalPlugins/identificadorMusica/capture.py:36
+msgid "Formato de áudio não suportado"
+msgstr "Unsupported audio format"
+
+#: globalPlugins/identificadorMusica/__init__.py:87
+msgid "Identifica música através do áudio do sistema ou do microfone"
+msgstr "Identify music using system audio or microphone"
+
+#: globalPlugins/identificadorMusica/__init__.py:10
+msgid "Identificador de Músicas"
+msgstr "Music Identifier"
+
+#: globalPlugins/identificadorMusica/__init__.py:29 globalPlugins/identificadorMusica/__init__.py:49
+msgid "Identificador de música"
+msgstr "Music Identifier"
+
+#: globalPlugins/identificadorMusica/__init__.py:236
+msgid "Identificar ficheiro"
+msgstr "Identify file"
+
+#: globalPlugins/identificadorMusica/__init__.py:217
+msgid "Identificar ficheiro selecionado no Explorador"
+msgstr "Identify the selected file in Windows Explorer"
+
+#: globalPlugins/identificadorMusica/__init__.py:25
+msgid "Identificar ficheiro..."
+msgstr "Identify file..."
+
+#: globalPlugins/identificadorMusica/__init__.py:112 globalPlugins/identificadorMusica/__init__.py:160
+msgid "Identificação cancelada."
+msgstr "Recognition cancelled."
+
+#: globalPlugins/identificadorMusica/__init__.py:91 globalPlugins/identificadorMusica/__init__.py:102
+msgid "Identificação em curso."
+msgstr "Recognition in progress."
+
+#: globalPlugins/identificadorMusica/__init__.py:287
+msgid "Informação copiada."
+msgstr "Information copied."
+
+#: globalPlugins/identificadorMusica/__init__.py:106 globalPlugins/identificadorMusica/__init__.py:243
+msgid "Instala o fpcalc.exe na pasta do Chromaprint. Consulta a ajuda do extra."
+msgstr "Install fpcalc.exe in the Chromaprint folder. See the add-on help."
+
+#: globalPlugins/identificadorMusica/__init__.py:269 globalPlugins/identificadorMusica/__init__.py:25
+msgid "Metadados do Windows"
+msgstr "Windows metadata"
+
+#: globalPlugins/identificadorMusica/__init__.py:55
+msgid "Microfone"
+msgstr "Microphone"
+
+#: globalPlugins/identificadorMusica/__init__.py:61
+msgid "Microfone anteriormente selecionado (indisponível)"
+msgstr "Previously selected microphone (unavailable)"
+
+#: globalPlugins/identificadorMusica/__init__.py:57
+msgid "Microfone predefinido do Windows"
+msgstr "Windows default microphone"
+
+#: globalPlugins/identificadorMusica/__init__.py:254 globalPlugins/identificadorMusica/__init__.py:148
+msgid "Música identificada por "
+msgstr "Music identified by "
+
+#: globalPlugins/identificadorMusica/__init__.py:280
+msgid "Música: "
+msgstr "Track: "
+
+#: globalPlugins/identificadorMusica/__init__.py:107
+msgid "Não existe áudio guardado."
+msgstr "No saved audio is available."
+
+#: globalPlugins/identificadorMusica/capture.py:66
+msgid "Não foi captado áudio suficiente. Confirma a fonte de áudio selecionada."
+msgstr "Not enough audio was captured. Check the selected audio source."
+
+#: globalPlugins/identificadorMusica/__init__.py:150
+msgid "Não foi encontrada nenhuma música ("
+msgstr "No music was found ("
+
+#: globalPlugins/identificadorMusica/__init__.py:254
+msgid "Não foi encontrada nenhuma música."
+msgstr "No music was found."
+
+#: globalPlugins/identificadorMusica/__init__.py:139
+msgid "Não foi encontrada nenhuma música. AcoustID não configurado."
+msgstr "No music was found. AcoustID is not configured."
+
+#: globalPlugins/identificadorMusica/__init__.py:38
+msgid "Não foi possível abrir a pasta do Chromaprint."
+msgstr "Could not open the Chromaprint folder."
+
+#: globalPlugins/identificadorMusica/services17.py:65
+msgid "Não foi possível consultar os metadados do Windows."
+msgstr "Could not retrieve Windows metadata."
+
+#: globalPlugins/identificadorMusica/__init__.py:59
+msgid "Não foi possível enumerar os microfones."
+msgstr "Could not list microphones."
+
+#: globalPlugins/identificadorMusica/__init__.py:280
+msgid "Não indicada pelo serviço"
+msgstr "Not provided by the service"
+
+#: globalPlugins/identificadorMusica/__init__.py:186
+msgid "O Chromaprint não conseguiu analisar o áudio: "
+msgstr "Chromaprint could not analyse the audio: "
+
+#: globalPlugins/identificadorMusica/__init__.py:129
+msgid "O áudio captado contém silêncio ou volume demasiado baixo."
+msgstr "The captured audio is silent or the volume is too low."
+
+#: globalPlugins/identificadorMusica/__init__.py:78
+msgid "Permitir pesquisa automática paga: "
+msgstr "Allow automatic paid search: "
+
+#: globalPlugins/identificadorMusica/__init__.py:69
+msgid "Pesquisar automaticamente no outro serviço se não houver correspondências"
+msgstr "Automatically search another service if no matches are found"
+
+#: globalPlugins/identificadorMusica/__init__.py:94
+msgid "Repetir pesquisa"
+msgstr "Retry search"
+
+#: globalPlugins/identificadorMusica/__init__.py:25
+msgid "Repetir pesquisa..."
+msgstr "Retry search..."
+
+#: globalPlugins/identificadorMusica/__init__.py:276
+msgid "Resultado da identificação"
+msgstr "Recognition result"
+
+#: globalPlugins/identificadorMusica/__init__.py:73
+msgid "Segredo ACRCloud"
+msgstr "ACRCloud access secret"
+
+#: globalPlugins/identificadorMusica/__init__.py:211
+msgid "Selecionar ficheiro musical"
+msgstr "Select music file"
+
+#: globalPlugins/identificadorMusica/__init__.py:73
+msgid "Servidor ACRCloud"
+msgstr "ACRCloud host"
+
+#: globalPlugins/identificadorMusica/__init__.py:66
+msgid "Serviço de identificação"
+msgstr "Recognition service"
+
+#: globalPlugins/identificadorMusica/__init__.py:65
+msgid "Serviço de identificação:"
+msgstr "Recognition service:"
+
+#: globalPlugins/identificadorMusica/__init__.py:236
+msgid "Serviço para identificar o ficheiro"
+msgstr "Service to identify the file"
+
+#: globalPlugins/identificadorMusica/__init__.py:73
+msgid "Token AudD"
+msgstr "AudD token"
+
+#: globalPlugins/identificadorMusica/__init__.py:205
+msgid "pedido rejeitado"
+msgstr "request rejected"
+
+#: globalPlugins/identificadorMusica/__init__.py:211
+msgid "Áudio (*.mp3;*.wav;*.flac;*.m4a;*.ogg;*.wma)"
+msgstr "Audio (*.mp3;*.wav;*.flac;*.m4a;*.ogg;*.wma)"
+
+#: globalPlugins/identificadorMusica/__init__.py:55
+msgid "Áudio do sistema"
+msgstr "System audio"
+

@@ -28,7 +28,8 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
                 gui.mainFrame.sysTrayIcon.Bind(wx.EVT_MENU,handler,item)
             self.item=self.menu.AppendSubMenu(self.submenu,_('Identificador de música'))
     def openHelp(self,event):
-        os.startfile(os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..','doc','pt','readme.html')))
+        path=addonHandler.getCodeAddon().getDocFilePath()
+        if path: os.startfile(path)
     def openChromaprint(self,event):
         try:
             os.makedirs(self.chromaprintDir,exist_ok=True)
@@ -66,7 +67,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
                 box.Add(wx.StaticText(d,label=_('Duração da captação em segundos:')),0,wx.ALL,8)
                 duration=wx.SpinCtrl(d,min=10,max=120,initial=int(s.get('duration',15))); box.Add(duration,0,wx.ALL,8)
                 fallback=wx.CheckBox(d,label=_('Pesquisar automaticamente no outro serviço se não houver correspondências')); fallback.SetValue(s.get('fallback',True)); box.Add(fallback,0,wx.ALL,8)
-                box.Add(wx.StaticText(d,label='Caminho do Python externo para Shazam (python.exe ou py):'),0,wx.ALL,8)
+                box.Add(wx.StaticText(d,label=_('Caminho do Python externo para Shazam (python.exe ou py):')),0,wx.ALL,8)
                 python=wx.TextCtrl(d,value=s.get('python','py')); box.Add(python,0,wx.EXPAND|wx.ALL,8)
                 extra={}
                 for name,label,secret in [('user',_('Chave de utilizador AcoustID'),True),('audd',_('Token AudD'),True),('acr_host',_('Servidor ACRCloud'),False),('acr_key',_('Chave ACRCloud'),True),('acr_secret',_('Segredo ACRCloud'),True)]:
@@ -101,7 +102,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
         if self.busy: ui.message(_('Identificação em curso.')); return
         s=self.load(); key=s.get('key',''); service=service or s.get('service','Shazam'); service=service if service in ['Shazam','AudD','ACRCloud'] else 'Shazam'
         exe=self.fpcalc
-        if service=='AcoustID' and not key: ui.message('Configura a chave API.'); return
+        if service=='AcoustID' and not key: ui.message(_('Configura a chave API.')); return
         if service=='AcoustID' and not os.path.isfile(exe): ui.message(_('Instala o fpcalc.exe na pasta do Chromaprint. Consulta a ajuda do extra.')); return
         if reuse and not os.path.isfile(os.path.join(self.diagnostics,'audio.wav')): ui.message(_('Não existe áudio guardado.')); return
         duration=max(10,min(120,int(s.get('duration',15))))
@@ -207,7 +208,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
         if self.busy or globalVars.appArgs.secure: return
         gui.mainFrame.prePopup()
         try:
-            with wx.FileDialog(gui.mainFrame,_('Selecionar ficheiro musical'),wildcard='Audio (*.mp3;*.wav;*.flac;*.m4a;*.ogg;*.wma)|*.mp3;*.wav;*.flac;*.m4a;*.ogg;*.wma|*.*|*.*',style=wx.FD_OPEN|wx.FD_FILE_MUST_EXIST) as d:
+            with wx.FileDialog(gui.mainFrame,_('Selecionar ficheiro musical'),wildcard=_('Áudio (*.mp3;*.wav;*.flac;*.m4a;*.ogg;*.wma)')+'|*.mp3;*.wav;*.flac;*.m4a;*.ogg;*.wma|*.*|*.*',style=wx.FD_OPEN|wx.FD_FILE_MUST_EXIST) as d:
                 if d.ShowModal()!=wx.ID_OK: return
                 path=d.GetPath()
         finally:
@@ -291,7 +292,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
         finally: gui.mainFrame.postPopup()
     def progress(self,service):
         if not self.dead:
-            tones.beep(550,100); ui.message('A consultar '+service+'.')
+            tones.beep(550,100); ui.message(_('A consultar {service}.').format(service=service))
             if self.signalTimer is None:
                 self.signalTimer=wx.CallLater(3000,self.processingSignal)
     def processingSignal(self):

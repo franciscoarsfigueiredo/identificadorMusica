@@ -1,3 +1,5 @@
+import addonHandler
+addonHandler.initTranslation()
 import ctypes as c
 import time, wave, uuid, struct, math
 from ctypes import wintypes as w
@@ -31,7 +33,7 @@ def capture(path,seconds,cancel,source="system",device_id=""):
         check(call(client,8,[c.POINTER(P)],c.byref(fmt)))
         tag,ch,rate,avg,align,bits,extra=struct.unpack('<HHIIHHH',c.string_at(fmt,18))
         if tag==65534: tag=struct.unpack_from('<I',c.string_at(fmt,40),24)[0]
-        if tag not in (1,3) or bits not in (16,24,32,64) or (tag==3 and bits not in (32,64)) or (tag==1 and bits==64): raise RuntimeError('Formato de áudio não suportado')
+        if tag not in (1,3) or bits not in (16,24,32,64) or (tag==3 and bits not in (32,64)) or (tag==1 and bits==64): raise RuntimeError(_('Formato de áudio não suportado'))
         check(call(client,3,[U,U,c.c_longlong,c.c_longlong,P,P],0,0 if source == "microphone" else 0x20000,10000000,0,fmt,None))
         iid=GUID('C8ADBD64-E71E-48a0-A4DE-185C395CD317')
         check(call(client,14,[P,c.POINTER(P)],c.byref(iid),c.byref(cap)))
@@ -60,8 +62,8 @@ def capture(path,seconds,cancel,source="system",device_id=""):
                             x=max(-32768,min(32767,int(sum(vals)/ch*32768))); peak=max(peak,abs(x)); struct.pack_into('<h',out,i*2,x)
                     f.writeframesraw(out); total+=count
                 finally: check(call(cap,4,[U],frames.value))
-        if cancel.is_set(): raise RuntimeError('Cancelado')
-        if total<rate*10: raise RuntimeError('Não foi captado áudio suficiente. Confirma a fonte de áudio selecionada.')
+        if cancel.is_set(): raise RuntimeError(_('Cancelado'))
+        if total<rate*10: raise RuntimeError(_('Não foi captado áudio suficiente. Confirma a fonte de áudio selecionada.'))
     finally:
         if started: call(client,11,[])
         for p in (cap,client,dev,en): release(p)
