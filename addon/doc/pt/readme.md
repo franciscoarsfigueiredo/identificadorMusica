@@ -139,28 +139,4 @@ O extra inclui componentes de terceiros. Os serviços de reconhecimento têm con
 
 ## Alterações
 
-### Versão 2.0
-
-Tradução da interface para inglês e ajuda no idioma do NVDA; sem alterações no reconhecimento musical.
-
-Preparação da primeira edição pública; sem alterações no reconhecimento musical.
-
-### Versão 1.7.6
-
-Encerramento dos processos externos, autenticação AcoustID por cabeçalhos e proteção dos diagnósticos.
-
-### Versão 1.7.5
-
-Chromaprint instalado separadamente numa pasta fixa da configuração do NVDA. Nova opção de menu para abrir a pasta; removido o campo de caminho do executável.
-
-### Versão 1.7.4
-
-Reorganização da ajuda e dos avisos de licenças. Sem alterações funcionais.
-
-### Versão 1.7.3
-
-Correção da gestão do foco nas janelas de escolha do ficheiro, do serviço e de repetição de pesquisa.
-
-### Versões 1.7 a 1.7.2
-
-Introdução de AudD, ACRCloud, identificação de ficheiros e metadados do Windows. Melhoria dos resultados AcoustID e correção do manifesto de instalação.
+Consulte o [histórico de alterações](https://github.com/franciscoarsfigueiredo/identificadorMusica/blob/main/CHANGELOG.md) no GitHub.

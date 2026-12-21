@@ -137,28 +137,4 @@ The add-on includes third-party components. Recognition services have their own 
 
 ## Changes
 
-### Version 2.0
-
-English interface translation and help in the NVDA language; no changes to music recognition.
-
-Preparation of the first public edition; recognition behavior unchanged.
-
-### Version 1.7.6
-
-External process shutdown, AcoustID header authentication and diagnostic redaction.
-
-### Version 1.7.5
-
-Chromaprint is installed separately in a fixed NVDA configuration folder. Added a menu command to open the folder and removed the executable path setting.
-
-### Version 1.7.4
-
-Reorganized help and license notices. No functional changes.
-
-### Version 1.7.3
-
-Improved focus handling in file selection, service selection and retry dialogs.
-
-### Versions 1.7 to 1.7.2
-
-Added AudD, ACRCloud, file recognition and Windows metadata. Improved AcoustID results and corrected the installation manifest.
+See the [changelog](https://github.com/franciscoarsfigueiredo/identificadorMusica/blob/main/CHANGELOG.md) (in Portuguese) on GitHub.

@@ -27,3 +27,7 @@ xcopy /E /I /Y dist\shazam-worker addon\globalPlugins\identificadorMusica\shazam
 ```
 
 These are proposed reconstruction commands, not a verified reproduction of the original build. Test the worker against a local audio file and test the resulting add-on in NVDA. Review the licenses and native dependencies of any newly built worker before distributing it. The original binary inventory is in addon/doc/licenses/WORKER-SHA256.txt. Do not commit credentials or diagnostic logs.
+
+## Changelog
+
+See the [changelog](CHANGELOG.md) (in Portuguese) and [published releases](https://github.com/franciscoarsfigueiredo/identificadorMusica/releases).
