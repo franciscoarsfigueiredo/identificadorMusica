@@ -2,9 +2,9 @@
 
 ## Informações
 
-Versão: 2.0.
+A informação sobre a versão e a compatibilidade com o NVDA consta do manifesto do extra, acessível através da Loja de extras ou do gestor de extras.
 
-Compatibilidade: NVDA 2023.1 e posteriores.
+[Descarregar a versão mais recente](https://github.com/franciscoarsfigueiredo/identificadorMusica/releases/latest/download/identificadorMusica.nvda-addon)
 
 ## Apresentação
 

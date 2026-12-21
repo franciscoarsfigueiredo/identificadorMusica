@@ -2,9 +2,9 @@
 
 ## Information
 
-Version: 2.0.
+The add-on manifest contains version and NVDA compatibility information, available through the Add-on Store or add-on manager.
 
-Compatibility: NVDA 2023.1 and later.
+[Download the latest version](https://github.com/franciscoarsfigueiredo/identificadorMusica/releases/latest/download/identificadorMusica.nvda-addon)
 
 ## Introduction
 
