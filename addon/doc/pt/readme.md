@@ -4,7 +4,7 @@
 
 Versão: 2.0.
 
-Compatibilidade: NVDA 2023.1 e posteriores. Última versão da API testada declarada: 2026.3.
+Compatibilidade: NVDA 2023.1 e posteriores.
 
 ## Apresentação
 
